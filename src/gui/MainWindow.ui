@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="windowTitle">
+   <string>BlackrockOutlet</string>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>400</width>
+    <height>360</height>
+   </size>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QFormLayout" name="formLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="label_device_type">
+        <property name="text">
+         <string>Device Type</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="combo_device_type">
+        <item>
+         <property name="text">
+          <string>Hub 1</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Hub 2</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Hub 3</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>NSP</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Legacy NSP</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>nPlay</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Custom</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="label_address">
+        <property name="text">
+         <string>Address</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="input_address">
+        <property name="placeholderText">
+         <string>192.168.137.128</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="label_port">
+        <property name="text">
+         <string>Port</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QSpinBox" name="input_port">
+        <property name="minimum">
+         <number>0</number>
+        </property>
+        <property name="maximum">
+         <number>65535</number>
+        </property>
+        <property name="value">
+         <number>51001</number>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="label_ccf">
+        <property name="text">
+         <string>CCF File</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="1">
+       <layout class="QHBoxLayout" name="ccf_layout">
+        <item>
+         <widget class="QLineEdit" name="input_ccf">
+          <property name="placeholderText">
+           <string>(optional)</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_browse_ccf">
+          <property name="text">
+           <string>Browse...</string>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>80</width>
+            <height>16777215</height>
+           </size>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item row="4" column="0">
+       <widget class="QLabel" name="label_group">
+        <property name="text">
+         <string>Sample Group</string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QComboBox" name="combo_group">
+        <item>
+         <property name="text">
+          <string>Auto (first active)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Group 1 (500 Hz)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Group 2 (1 kHz)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Group 3 (2 kHz)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Group 4 (10 kHz)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Group 5 (30 kHz)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Group 6 (30 kHz raw)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>None (heartbeat only)</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item row="5" column="0">
+       <widget class="QLabel" name="label_name">
+        <property name="text">
+         <string>Stream Name</string>
+        </property>
+       </widget>
+      </item>
+      <item row="5" column="1">
+       <widget class="QLineEdit" name="input_name">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>(auto: Blackrock-Hub1)</string>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="0">
+       <widget class="QLabel" name="label_format">
+        <property name="text">
+         <string>Data Format</string>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="1">
+       <widget class="QComboBox" name="combo_format">
+        <item>
+         <property name="text">
+          <string>Raw (int16)</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Scaled (uV, float32)</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item row="7" column="0" colspan="2">
+       <widget class="QCheckBox" name="check_heartbeat">
+        <property name="text">
+         <string>Stream device heartbeat timestamps</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <spacer name="verticalSpacer">
+      <property name="orientation">
+       <enum>Qt::Orientation::Vertical</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>20</width>
+        <height>20</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item>
+     <widget class="QPushButton" name="linkButton">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>0</width>
+        <height>40</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>Link</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>&amp;File</string>
+    </property>
+    <addaction name="actionLoad_Configuration"/>
+    <addaction name="actionSave_Configuration"/>
+    <addaction name="separator"/>
+    <addaction name="actionQuit"/>
+   </widget>
+   <widget class="QMenu" name="menuHelp">
+    <property name="title">
+     <string>&amp;Help</string>
+    </property>
+    <addaction name="actionAbout"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuHelp"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionLoad_Configuration">
+   <property name="text">
+    <string>&amp;Load Configuration...</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+L</string>
+   </property>
+  </action>
+  <action name="actionSave_Configuration">
+   <property name="text">
+    <string>&amp;Save Configuration...</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+S</string>
+   </property>
+  </action>
+  <action name="actionQuit">
+   <property name="text">
+    <string>&amp;Quit</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+Q</string>
+   </property>
+  </action>
+  <action name="actionAbout">
+   <property name="text">
+    <string>&amp;About...</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
